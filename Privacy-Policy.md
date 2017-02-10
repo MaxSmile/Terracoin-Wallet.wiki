@@ -4,8 +4,6 @@ The application does not collect nor share any personal information. TerraCoin i
 
 The application requests access to following features of the user's device:
 
-Camera: Allows for scanning QR codes. Immediately after parsing the QR code, the image is deleted from memory.
-
-External storage: To be able to keep wallet backups and restore from backups. No other file types are accessed.
-
-Full network access: Enables the app to connect to the TerraCoin network and fetch auxilliary data like exchange rates.
+*Camera: Allows for scanning QR codes. Immediately after parsing the QR code, the image is deleted from memory.
+*External storage: To be able to keep wallet backups and restore from backups. No other file types are accessed.
+*Full network access: Enables the app to connect to the TerraCoin network and fetch auxilliary data like exchange rates.
